@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Rovog_Pr-31_v4</string>
+    <string name="registr">Регистрация</string>
+    <string name="vhodBtn">Войти</string>
+    <string name="vhodLogPass">Введите ваш логин и пароль</string>
+    <string name="Log">Логин</string>
+    <string name="Pass">Пароль</string>
+    <string name="creditCal">Кредитный калькулятор</string>
+    <string name="creditCount">Сколько вам нужно</string>
+    <string name="creditMin">от 30 000</string>
+    <string name="creditMax">до 100 000</string>
+    <string name="vvodcreditSrok">введите срок кредита</string>
+    <string name="creditRascht">РАССЧИТАТЬ</string>
+    <string name="creditEj">ежемесячный платёж</string>
+    <string name="creditsSum">Сумма кредита</string>
+    <string name="creditSrok">срок кредита</string>
+</resources>
